@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>みろく沢炭砿資料館｜いわき市内郷白水町の地域歴史博物館</title>
-  <meta name="description" content="福島県いわき市内郷白水町にある、みろく沢炭砿資料館の公式サイトです。常磐炭鉱の歴史と地域の記憶を落ち着いた雰囲気で紹介します。">
+  <meta name="description" content="福島県いわき市内郷白水町にある、みろく沢炭砿資料館の公式サイトです。常磐炭田の古写真を使った映像、内郷と湯本の今昔写真、炭鉱の道具の解説と見学案内をご覧いただけます。">
   <meta name="robots" content="index, follow">
   <meta name="format-detection" content="telephone=no">
   <meta name="theme-color" content="#1d130d">
@@ -13,8 +13,8 @@
   <meta property="og:title" content="みろく沢炭砿資料館｜いわき市内郷白水町の地域歴史博物館">
   <meta property="og:description" content="常磐炭鉱の歴史と地域の記憶にふれる、みろく沢炭砿資料館の公式サイトです。">
   <meta property="og:image" content="https://raw.githubusercontent.com/tyzhsnsa/image/main/10.jpg">
-  <link rel="preconnect" href="https://raw.githubusercontent.com">
-  <link rel="preload" as="image" href="https://raw.githubusercontent.com/tyzhsnsa/image/main/10.jpg">
+  <link rel="preload" as="image" href="assets/archive/stacks.webp">
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
   <style>
     :root {
       --coal: #0f0b08;
@@ -100,7 +100,7 @@
     }
 
     .container {
-      width: min(1120px, calc(100% - 40px));
+      width: min(1200px, 88%);
       margin: 0 auto;
     }
 
@@ -129,28 +129,6 @@
       font-family: var(--font-serif);
       font-weight: 700;
       letter-spacing: 0.08em;
-    }
-
-    .brand-mark {
-      display: grid;
-      place-items: center;
-      flex: 0 0 auto;
-      width: 42px;
-      height: 42px;
-      color: var(--brass);
-      background: linear-gradient(145deg, #2a1b12, #0b0806);
-      border: 1px solid rgba(195, 154, 82, 0.74);
-      border-radius: 50%;
-      box-shadow: inset 0 0 18px rgba(195, 154, 82, 0.22);
-    }
-
-    .brand-mark span {
-      width: 20px;
-      height: 20px;
-      border: 2px solid currentColor;
-      border-top-color: transparent;
-      border-left-color: transparent;
-      transform: rotate(45deg);
     }
 
     .brand-text {
@@ -244,58 +222,6 @@
       scroll-margin-top: 92px;
     }
 
-    .hero {
-      position: relative;
-      display: flex;
-      align-items: center;
-      min-height: clamp(560px, 78svh, 720px);
-      padding: 74px 0 76px;
-      overflow: hidden;
-      border-bottom: 1px solid var(--line);
-      background:
-        linear-gradient(90deg, rgba(15, 11, 8, 0.84) 0%, rgba(15, 11, 8, 0.58) 42%, rgba(15, 11, 8, 0.12) 100%),
-        linear-gradient(180deg, rgba(15, 11, 8, 0.04), rgba(15, 11, 8, 0.62)),
-        url("https://raw.githubusercontent.com/tyzhsnsa/image/main/10.jpg") center / cover no-repeat;
-    }
-
-    .hero::after {
-      content: "";
-      position: absolute;
-      inset: auto 0 0;
-      height: 140px;
-      pointer-events: none;
-      background: linear-gradient(180deg, transparent, rgba(15, 11, 8, 0.96));
-    }
-
-    .hero-content {
-      position: relative;
-      z-index: 1;
-      width: min(880px, 100%);
-    }
-
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      margin: 0 0 20px;
-      padding: 8px 13px;
-      color: var(--muted);
-      font-size: 14px;
-      letter-spacing: 0.08em;
-      background: rgba(44, 29, 20, 0.78);
-      border: 1px solid rgba(195, 154, 82, 0.42);
-      border-radius: 999px;
-    }
-
-    .eyebrow::before {
-      content: "";
-      width: 8px;
-      height: 8px;
-      background: var(--brass);
-      border-radius: 50%;
-      box-shadow: 0 0 14px rgba(195, 154, 82, 0.8);
-    }
-
     h1,
     h2,
     h3 {
@@ -303,67 +229,6 @@
       font-family: var(--font-serif);
       line-height: 1.28;
       letter-spacing: 0.04em;
-    }
-
-    h1 {
-      max-width: 880px;
-      font-size: clamp(42px, 5.6vw, 72px);
-      line-height: 1.04;
-      letter-spacing: 0.02em;
-      white-space: nowrap;
-      text-shadow: 0 6px 30px rgba(0, 0, 0, 0.58);
-    }
-
-    .hero-lead {
-      max-width: 680px;
-      margin: 24px 0 0;
-      color: rgba(244, 234, 216, 0.9);
-      font-size: clamp(17px, 2.2vw, 22px);
-      font-weight: 500;
-    }
-
-    .language-strip {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px 16px;
-      align-items: center;
-      margin-top: 18px;
-      color: rgba(244, 234, 216, 0.82);
-      font-size: 14px;
-    }
-
-    .language-strip p {
-      margin: 0;
-    }
-
-    .language-links {
-      display: inline-flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      align-items: center;
-    }
-
-    .language-links button {
-      padding: 6px 10px;
-      color: var(--cream);
-      background: rgba(15, 11, 8, 0.42);
-      border: 1px solid rgba(244, 234, 216, 0.18);
-      border-radius: var(--radius);
-      cursor: pointer;
-    }
-
-    .language-links button:hover,
-    .language-links button:focus-visible,
-    .language-links button.is-active {
-      background: rgba(195, 154, 82, 0.18);
-      outline: none;
-    }
-
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 30px;
     }
 
     .button {
@@ -400,24 +265,6 @@
     .button-primary:focus-visible {
       color: #1d130d;
       background: #d4ad67;
-    }
-
-    .hero-facts {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin: 28px 0 0;
-      padding: 0;
-      list-style: none;
-    }
-
-    .hero-facts li {
-      padding: 8px 12px;
-      color: rgba(244, 234, 216, 0.88);
-      font-size: 14px;
-      background: rgba(15, 11, 8, 0.48);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
     }
 
     .section {
@@ -814,7 +661,7 @@
       }
     }
 
-    @media (max-width: 760px) {
+    @media (max-width: 1020px) {
       .container {
         width: min(100% - 28px, 1120px);
       }
@@ -851,29 +698,14 @@
         padding: 12px 14px;
       }
 
-      .hero {
-        min-height: auto;
-        padding: 68px 0 64px;
-        background:
-          linear-gradient(180deg, rgba(15, 11, 8, 0.56) 0%, rgba(15, 11, 8, 0.82) 72%, rgba(15, 11, 8, 0.9) 100%),
-          url("https://raw.githubusercontent.com/tyzhsnsa/image/main/10.jpg") center / cover no-repeat;
-      }
-
-      h1 {
-        font-size: clamp(34px, 9.2vw, 44px);
-        line-height: 1.08;
-        white-space: normal;
-      }
-
-      .hero-actions,
       .button {
         width: 100%;
-      }
-
-      .button {
         min-height: 50px;
       }
 
+    }
+
+    @media (max-width: 760px) {
       .feature-grid,
       .exhibit-grid,
       .recommend-grid {
@@ -920,6 +752,8 @@
       }
     }
   </style>
+  <link rel="stylesheet" href="exhibition.css">
+  <noscript><style>.reveal{opacity:1;transform:none}.online,.scene-controls,.language,.hero-actions .button-primary,.menu-button,.recommend-link{display:none}</style></noscript>
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -944,51 +778,103 @@
 <body>
   <a class="skip-link" href="#main">本文へ移動</a>
 
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="M3 12h18M14 5l7 7-7 7"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="m6.8 4.6 12.6 7.4-12.6 7.4z" fill="currentColor" stroke-linejoin="round"/></symbol>
+    <symbol id="i-split" viewBox="0 0 24 24"><path d="M12 3v18m-5-13-4 4 4 4m10-8 4 4-4 4"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M4 3h4l2 5-3 2c1.5 3 4 5.5 7 7l2-3 5 2v4q0 2-3 1.5C10 20 4 14 2.5 6Q2 3 4 3Z"/></symbol>
+    <symbol id="i-photo" viewBox="0 0 24 24"><path d="M3 7h4l2-3h6l2 3h4v13H3z"/><circle cx="12" cy="13" r="4"/></symbol>
+  </svg>
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="#top" aria-label="みろく沢炭砿資料館の先頭へ">
-        <span class="brand-mark" aria-hidden="true"><span></span></span>
+        <svg aria-hidden="true" class="brand-mark" viewBox="0 0 48 48" fill="none" stroke="currentColor">
+          <circle cx="24" cy="24" r="22.8" stroke-width="1.2"/>
+          <g fill="currentColor" stroke="none">
+            <path id="pick" d="M11 12q9 2 16 13l-3-1-4-4-1 1.2-4-4-4-2zM19 18l17 17-2 2-17-17z"/>
+            <path d="M12 25Q20 12 34 10q-5 3-10 8l-1 2-3 1zM10 34l21-21 2 2-21 21z"/>
+          </g>
+        </svg>
         <span class="brand-text">みろく沢炭砿資料館</span>
       </a>
       <button class="menu-button" type="button" aria-label="メニューを開閉" aria-controls="site-nav" aria-expanded="false">
         <span class="menu-lines" aria-hidden="true"></span>
       </button>
       <nav class="site-nav" id="site-nav" aria-label="主要メニュー">
-        <a href="#features">特徴</a>
+        <a href="#online" data-t="online">オンライン展示</a>
+        <a href="#features" data-t="about">資料館について</a>
         <a href="#exhibits">展示内容</a>
         <a href="#guide">見学案内</a>
-        <a href="#recommend">おすすめ</a>
         <a href="#access">アクセス</a>
         <a href="#contact">お問い合わせ</a>
       </nav>
+      <label class="language">
+        <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.7"/><ellipse cx="12" cy="12" rx="4.3" ry="9.7"/><path d="M2 12h20"/></svg>
+        <span id="locale">日本語</span>
+        <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg>
+        <select class="language-links" aria-label="言語案内">
+          <option lang="ja" value="ja">日本語</option>
+          <option lang="en" value="en">English</option>
+          <option lang="zh-Hans" value="zh">中文</option>
+        </select>
+      </label>
     </div>
   </header>
 
   <main id="main">
     <section class="hero" id="top" aria-labelledby="hero-title">
+      <img id="scene" src="assets/archive/stacks.webp" alt="" fetchpriority="high">
+      <div class="container hero-content">
+        <p class="location" data-t="location">福島県いわき市内郷白水町</p>
+        <h1 id="hero-title">みろく沢炭砿資料館</h1>
+        <p class="intro" data-t="intro">石炭を掘る人、運ぶ人、家で待つ人。<br>常磐炭田の暮らしを、写真と道具でたどります。</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#film" aria-haspopup="dialog">
+            <svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>
+            <span data-t="play">AI映像を見る</span><span class="duration">0:30</span>
+          </a>
+          <a class="button visit" href="#guide"><span data-t="visit">見学案内</span><svg class="icon" aria-hidden="true"><use href="#i-next"/></svg></a>
+          <a class="quick-phone" href="tel:0246266282"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>0246-26-6282</a>
+        </div>
+      </div>
+      <div class="container photo-bar">
+        <div class="photo-credit" aria-live="polite"><svg class="icon" aria-hidden="true"><use href="#i-photo"/></svg>
+          <a id="scene-caption" href="https://dl.ndl.go.jp/pid/13834987/1/107" target="_blank" rel="noopener">内郷炭坑  『福島県写真帖』1908年刊</a>
+        </div>
+        <div class="scene-controls">
+          <span class="folio" aria-hidden="true"><b>01</b><span></span>03</span>
+          <button type="button" class="round reverse" data-label="prev" id="prev"><svg class="icon" aria-hidden="true"><use href="#i-next"/></svg></button>
+          <button type="button" class="round" data-label="next" id="next"><svg class="icon" aria-hidden="true"><use href="#i-next"/></svg></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="online" id="online" aria-labelledby="online-title">
       <div class="container">
-        <div class="hero-content reveal">
-          <p class="eyebrow">地域歴史博物館</p>
-          <h1 id="hero-title">みろく沢炭砿資料館</h1>
-          <p class="hero-lead">いわき市内郷白水町に残る、常磐炭鉱の歴史を伝える小さな資料館です。</p>
-          <div class="language-strip">
-            <p>English and Chinese information available. 英语・中文介绍</p>
-            <nav class="language-links" aria-label="言語案内">
-              <button class="is-active" type="button" data-lang="ja" aria-pressed="true">日本語</button>
-              <button type="button" data-lang="en" lang="en" aria-pressed="false">English</button>
-              <button type="button" data-lang="zh" lang="zh-Hans" aria-pressed="false">中文</button>
-            </nav>
-          </div>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#guide">見学案内を見る</a>
-            <a class="button" href="tel:0246266282">0246&#8209;26&#8209;6282へ電話</a>
-          </div>
-          <ul class="hero-facts">
-            <li>所在地：福島県いわき市内郷白水町</li>
-            <li>営業時間：9:00〜16:30</li>
-            <li>カテゴリ：地域歴史博物館</li>
-            <li>英語・中国語案内あり</li>
-          </ul>
+        <div class="online-heading">
+          <h2 id="online-title" data-t="online">オンライン展示</h2>
+          <span lang="en" aria-hidden="true">ONLINE EXHIBITION</span>
+        </div>
+        <div class="gateways">
+          <a href="#film" aria-haspopup="dialog" class="gateway">
+            <img src="assets/archive/yumoto.webp" alt="">
+            <span class="gate-mark" aria-hidden="true"><svg class="icon"><use href="#i-play"/></svg></span>
+            <span class="gate-copy"><small lang="en">01 &nbsp; / &nbsp; FILM</small><strong data-t="film">古写真から生まれた映像</strong></span>
+            <svg class="icon up-right" aria-hidden="true"><use href="#i-next"/></svg>
+          </a>
+          <a href="#compare" aria-haspopup="dialog" class="gateway">
+            <img src="assets/places/comparison.webp" alt="">
+            <span class="gate-mark split-mark" aria-hidden="true"><svg class="icon"><use href="#i-split"/></svg></span>
+            <span class="gate-copy"><small lang="en">02 &nbsp; / &nbsp; THEN &amp; NOW</small><strong data-t="compare">写真で見る町の今昔</strong></span>
+            <svg class="icon up-right" aria-hidden="true"><use href="#i-next"/></svg>
+          </a>
+          <a href="#tools" aria-haspopup="dialog" class="gateway">
+            <img src="assets/collection/helmets.webp" alt="">
+            <span class="gate-copy"><small lang="en">03 &nbsp; / &nbsp; COLLECTION</small><strong data-t="tools">炭鉱の道具と暮らし</strong></span>
+            <svg class="icon up-right" aria-hidden="true"><use href="#i-next"/></svg>
+          </a>
         </div>
       </div>
     </section>
@@ -997,33 +883,33 @@
       <div class="container">
         <div class="section-heading reveal">
           <div>
-            <p class="section-kicker">資料館の特徴</p>
-            <h2 id="features-title">炭鉱文化を、身近な地域の記憶として伝える場所。</h2>
+            <p class="section-kicker">資料館の歩み</p>
+            <h2 id="features-title">鶏小屋から始まった資料館</h2>
           </div>
-          <p class="section-lead">派手な展示演出ではなく、暮らしの道具や記録の積み重ねから、かつての産業と人々の営みを落ち着いて見つめられる構成です。</p>
+          <p class="section-lead">みろく沢で20年、石炭を掘り続けた渡辺為雄さん。炭鉱を離れたあと、自宅前の鶏小屋の一角に、集めてきた道具と写真を並べました。</p>
         </div>
 
         <div class="feature-grid">
           <article class="feature-card reveal">
             <span class="number">一</span>
-            <h3>地域に根ざした資料</h3>
-            <p>内郷白水町周辺に残る常磐炭鉱の歴史資料にふれながら、地域の歩みを具体的な手触りで学べます。</p>
+            <h3>閉山後に始めた収集</h3>
+            <p>1963年3月、勤めていた炭鉱が閉山。渡辺さんは養鶏を始め、そのかたわら、昔の写真や炭鉱の道具を集めました。</p>
           </article>
           <article class="feature-card reveal">
             <span class="number">二</span>
-            <h3>昭和の空気を感じる展示</h3>
-            <p>時代の雰囲気を残す写真や道具を通して、炭鉱で働いた人々とその暮らしを想像できます。</p>
+            <h3>鶏小屋を自分の手で改装</h3>
+            <p>鶏小屋の半分が空くと、金網を外してほこりを払い、長男が持ってきたベニヤ板を張りました。こうして展示室ができました。</p>
           </article>
           <article class="feature-card reveal">
             <span class="number">三</span>
-            <h3>静かに見学しやすい空間</h3>
-            <p>歴史資料館らしい落ち着いた雰囲気で、観光、学習、地域研究の下調べにも使いやすい施設です。</p>
+            <h3>1989年11月3日、開館</h3>
+            <p>坑内を照らしたカンテラや石炭を掘ったつるはし。館内には、働く人の道具と一緒に、社宅で使った洗濯板や鉄瓶も並びます。</p>
           </article>
         </div>
 
         <figure class="wide-photo reveal">
-          <img src="https://raw.githubusercontent.com/tyzhsnsa/image/main/7.jpg" alt="みろく沢炭砿資料館の展示と館内の様子" loading="lazy">
-          <figcaption>常磐炭鉱の記憶を伝える資料を、落ち着いた視線で見学できます。</figcaption>
+          <img src="assets/collection/helmets.webp" alt="棚に並ぶ黄色や水色のヘルメットと正面のヘッドランプ" loading="lazy">
+          <figcaption><span>棚に並ぶヘルメット。正面には、顔の向く先を照らすランプが付いています。</span><br><a href="https://www.jyoban-coalfield.com/organization/organization7/"><u>常磐炭田ネットワークで開館の記録と所蔵品目録を見る</u></a></figcaption>
         </figure>
       </div>
     </section>
@@ -1033,38 +919,38 @@
         <div class="section-heading reveal">
           <div>
             <p class="section-kicker">展示内容</p>
-            <h2 id="exhibits-title">写真、道具、記録から炭鉱の時代をたどる。</h2>
+            <h2 id="exhibits-title">展示室と庭を歩く</h2>
           </div>
-          <p class="section-lead">展示の見どころを分かりやすく整理し、初めて訪れる人にも資料館の魅力が伝わるようにまとめています。</p>
+          <p class="section-lead">壁いっぱいの写真を見たら、庭のレールにも目を向けてみてください。石炭を積んだ炭車を、どんな仕組みで坂の上まで運んだのでしょう。</p>
         </div>
 
         <div class="exhibit-grid">
           <article class="exhibit-card reveal">
-            <img src="https://raw.githubusercontent.com/tyzhsnsa/image/main/8.jpg" alt="炭鉱資料の展示写真" loading="lazy">
+            <img src="assets/collection/museum.webp" alt="展示室の長い通路と壁に飾られた写真、梁から下がる資料" loading="lazy">
             <div class="exhibit-body">
-              <h3>採炭で使用された道具</h3>
-              <p>採炭に使われた器具や関連資料から、炭鉱での仕事の流れを具体的に知ることができます。</p>
+              <h3>写真が並ぶ展示室</h3>
+              <p>通路の両側に道具が並び、梁からも資料が下がっています。壁の古写真には、坑内で働く人の姿も見えます。</p>
             </div>
           </article>
           <article class="exhibit-card reveal">
-            <img src="https://raw.githubusercontent.com/tyzhsnsa/image/main/2.jpg" alt="館内に並ぶ歴史資料の写真" loading="lazy">
+            <img src="assets/collection/hoist.webp" alt="屋外の波板屋根の下にある巻き上げ機の歯車とドラム" loading="lazy">
             <div class="exhibit-body">
-              <h3>炭鉱での暮らし</h3>
-              <p>仕事を支えた生活用品や日々の記録を通して、炭鉱とともにあった暮らしにふれられます。</p>
+              <h3>巻き上げ機（復元）</h3>
+              <p>大きな歯車の奥にあるのは、ロープを巻き取るドラムです。回転するたびに、重い炭車を少しずつ引き上げます。</p>
             </div>
           </article>
           <article class="exhibit-card reveal">
-            <img src="https://raw.githubusercontent.com/tyzhsnsa/image/main/3.jpg" alt="昭和の雰囲気を残す展示資料の写真" loading="lazy">
+            <img src="assets/collection/wagon.webp" alt="木陰のレールに載った黄色い炭車" loading="lazy">
             <div class="exhibit-body">
-              <h3>当時の写真と記録</h3>
-              <p>写真や資料に残された風景から、昭和期のまちの空気や人々の営みをたどれます。</p>
+              <h3>レールの上の炭車</h3>
+              <p>石炭を運んだトロッコです。横から見ると、長い荷台の下に小さな車輪が並んでいるのがわかります。</p>
             </div>
           </article>
           <article class="exhibit-card reveal">
-            <img src="https://raw.githubusercontent.com/tyzhsnsa/image/main/10.jpg" alt="みろく沢炭砿資料館の外観または周辺の様子" loading="lazy">
+            <img src="assets/collection/entrance.webp" alt="青い屋根の下にある丸太組みの入口と、その右の白い標柱" loading="lazy">
             <div class="exhibit-body">
-              <h3>内郷白水町の歩み</h3>
-              <p>炭鉱と地域がともに歩んだ歴史を、観光や学習の入り口として分かりやすく伝えます。</p>
+              <h3>丸太で囲んだ入口</h3>
+              <p>丸太を組んだ入口の右手に、白い標柱があります。「炭鉱の生産用具類」がいわき市の有形民俗文化財に指定されたことを伝えています。</p>
             </div>
           </article>
         </div>
@@ -1216,6 +1102,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <p class="footer-copy"><span id="year"></span> みろく沢炭砿資料館</p>
+      <a href="#recommend" class="recommend-link" data-t="recommend">こんな方におすすめ</a>
       <p class="footer-credit">
         <span class="support-label">制作・運営サポート</span>
         <span class="support-name">Web改善ラボ</span>
@@ -1223,62 +1110,118 @@
     </div>
   </footer>
 
+  <dialog class="viewer" aria-labelledby="viewer-title">
+    <div class="viewer-top">
+      <h2 id="viewer-title"></h2>
+      <button type="button" class="round" id="dismiss" autofocus data-label="close"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+    <div class="viewer-body">
+      <article data-page="film" hidden>
+        <video controls playsinline preload="none" poster="assets/archive/stacks.webp" data-label="film"></video>
+        <p class="note" data-t="movieNote"></p>
+        <details>
+          <summary data-t="stills"></summary>
+          <div class="stills">
+            <a href="https://dl.ndl.go.jp/pid/13834987/1/107" target="_blank" rel="noopener"><img data-file="archive/stacks" alt=""><span data-t="still1"></span></a>
+            <a href="https://dl.ndl.go.jp/pid/13747883/1/110" target="_blank" rel="noopener"><img data-file="archive/works" alt=""><span data-t="still2"></span></a>
+            <a href="https://dl.ndl.go.jp/pid/13834987/1/109" target="_blank" rel="noopener"><img data-file="archive/yumoto" alt=""><span data-t="still3"></span></a>
+          </div>
+          <p class="source" data-t="filmSource"></p>
+        </details>
+      </article>
+      <article data-page="compare" hidden>
+        <div class="choices">
+          <button type="button" data-place="uchigo" data-t="uchigo"></button>
+          <button type="button" data-place="shiramizu" data-t="shiramizu"></button>
+          <button type="button" data-place="yumoto" data-t="yumoto"></button>
+        </div>
+        <div class="compare-box">
+          <img class="now" alt="">
+          <img class="then" alt="">
+          <span class="split-grip" aria-hidden="true"><svg class="icon"><use href="#i-split"/></svg></span>
+          <input type="range" min="0" max="100" value="50" data-label="adjust">
+        </div>
+        <div class="periods">
+          <button type="button" data-value="100" data-t="oldDate"></button>
+          <button type="button" data-value="50" data-t="half"></button>
+          <button type="button" data-value="0" data-t="newDate"></button>
+        </div>
+        <p class="hint" data-t="drag"></p>
+        <p class="note" id="observation" aria-live="polite"></p>
+        <p class="source" id="gsi-credit"><a href="https://maps.gsi.go.jp/development/ichiran.html#ort_old10" target="_blank" rel="noopener" data-t="gsi"></a><span data-t="mosaic"></span> · <a target="_blank" rel="noopener" id="town" data-t="town"></a></p>
+        <p class="source" id="yumoto-credit" hidden>
+          <a href="https://dl.ndl.go.jp/pid/13834987/1/109" target="_blank" rel="noopener" data-t="book"></a> ·
+          <a href="https://commons.wikimedia.org/wiki/File:Remote_view_of_Yumoto_Station_02.jpg" target="_blank" rel="noopener" data-t="station"></a>
+          © ノボホショコロトソ · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> <span data-t="changes"></span>
+        </p>
+      </article>
+      <article data-page="tools" hidden>
+        <div class="choices">
+          <button type="button" data-shelf="0" data-t="mine"></button>
+          <button type="button" data-shelf="1" data-t="home"></button>
+        </div>
+        <div class="object-layout">
+          <div class="shelf"></div>
+          <div class="object" aria-live="polite">
+            <figure><img alt=""><figcaption></figcaption></figure>
+            <div class="object-text">
+              <small></small>
+              <h3></h3>
+              <p></p>
+            </div>
+          </div>
+        </div>
+        <p class="source"><a href="https://www.jyoban-coalfield.com/organization/organization7/" target="_blank" rel="noopener" data-t="catalog"></a> <span id="reference"></span> <span id="testimony" data-t="testimony" hidden></span></p>
+      </article>
+    </div>
+  </dialog>
+  <script src="exhibition.js"></script>
   <script>
     (() => {
       const menuButton = document.querySelector(".menu-button");
       const nav = document.querySelector(".site-nav");
       const year = document.querySelector("#year");
-      const languageButtons = document.querySelectorAll(".language-links button[data-lang]");
+      const languagePicker = document.querySelector(".language-links");
       const currentYear = new Date().getFullYear();
       const translations = {
         ja: {
           htmlLang: "ja",
           title: "みろく沢炭砿資料館｜いわき市内郷白水町の地域歴史博物館",
-          description: "福島県いわき市内郷白水町にある、みろく沢炭砿資料館の公式サイトです。常磐炭鉱の歴史と地域の記憶を落ち着いた雰囲気で紹介します。",
+          description: "福島県いわき市内郷白水町にある、みろく沢炭砿資料館の公式サイトです。常磐炭田の古写真を使った映像、内郷と湯本の今昔写真、炭鉱の道具の解説と見学案内をご覧いただけます。",
           ogDescription: "常磐炭鉱の歴史と地域の記憶にふれる、みろく沢炭砿資料館の公式サイトです。",
           text: {
             ".skip-link": "本文へ移動",
             ".brand-text": "みろく沢炭砿資料館",
-            '.site-nav a[href="#features"]': "特徴",
             '.site-nav a[href="#exhibits"]': "展示内容",
             '.site-nav a[href="#guide"]': "見学案内",
-            '.site-nav a[href="#recommend"]': "おすすめ",
             '.site-nav a[href="#access"]': "アクセス",
             '.site-nav a[href="#contact"]': "お問い合わせ",
-            ".eyebrow": "地域歴史博物館",
             "#hero-title": "みろく沢炭砿資料館",
-            ".hero-lead": "いわき市内郷白水町に残る、常磐炭鉱の歴史を伝える小さな資料館です。",
-            ".language-strip > p": "英語・中国語の案内に対応しています。",
-            ".hero-actions .button-primary": "見学案内を見る",
-            '.hero-actions .button[href^="tel:"]': "0246\u201126\u20116282へ電話",
-            ".hero-facts li:nth-child(1)": "所在地：福島県いわき市内郷白水町",
-            ".hero-facts li:nth-child(2)": "営業時間：9:00〜16:30",
-            ".hero-facts li:nth-child(3)": "カテゴリ：地域歴史博物館",
-            ".hero-facts li:nth-child(4)": "英語・中国語案内あり",
-            "#features .section-kicker": "資料館の特徴",
-            "#features-title": "炭鉱文化を、身近な地域の記憶として伝える場所。",
-            "#features .section-lead": "派手な展示演出ではなく、暮らしの道具や記録の積み重ねから、かつての産業と人々の営みを落ち着いて見つめられる構成です。",
+            "#features .section-kicker": "資料館の歩み",
+            "#features-title": "鶏小屋から始まった資料館",
+            "#features .section-lead": "みろく沢で20年、石炭を掘り続けた渡辺為雄さん。炭鉱を離れたあと、自宅前の鶏小屋の一角に、集めてきた道具と写真を並べました。",
             "#features .feature-card:nth-child(1) .number": "一",
-            "#features .feature-card:nth-child(1) h3": "地域に根ざした資料",
-            "#features .feature-card:nth-child(1) p": "内郷白水町周辺に残る常磐炭鉱の歴史資料にふれながら、地域の歩みを具体的な手触りで学べます。",
+            "#features .feature-card:nth-child(1) h3": "閉山後に始めた収集",
+            "#features .feature-card:nth-child(1) p": "1963年3月、勤めていた炭鉱が閉山。渡辺さんは養鶏を始め、そのかたわら、昔の写真や炭鉱の道具を集めました。",
             "#features .feature-card:nth-child(2) .number": "二",
-            "#features .feature-card:nth-child(2) h3": "昭和の空気を感じる展示",
-            "#features .feature-card:nth-child(2) p": "時代の雰囲気を残す写真や道具を通して、炭鉱で働いた人々とその暮らしを想像できます。",
+            "#features .feature-card:nth-child(2) h3": "鶏小屋を自分の手で改装",
+            "#features .feature-card:nth-child(2) p": "鶏小屋の半分が空くと、金網を外してほこりを払い、長男が持ってきたベニヤ板を張りました。こうして展示室ができました。",
             "#features .feature-card:nth-child(3) .number": "三",
-            "#features .feature-card:nth-child(3) h3": "静かに見学しやすい空間",
-            "#features .feature-card:nth-child(3) p": "歴史資料館らしい落ち着いた雰囲気で、観光、学習、地域研究の下調べにも使いやすい施設です。",
-            ".wide-photo figcaption": "常磐炭鉱の記憶を伝える資料を、落ち着いた視線で見学できます。",
+            "#features .feature-card:nth-child(3) h3": "1989年11月3日、開館",
+            "#features .feature-card:nth-child(3) p": "坑内を照らしたカンテラや石炭を掘ったつるはし。館内には、働く人の道具と一緒に、社宅で使った洗濯板や鉄瓶も並びます。",
+            ".wide-photo figcaption span": "棚に並ぶヘルメット。正面には、顔の向く先を照らすランプが付いています。",
+            ".wide-photo figcaption a u": "常磐炭田ネットワークで開館の記録と所蔵品目録を見る",
             "#exhibits .section-kicker": "展示内容",
-            "#exhibits-title": "写真、道具、記録から炭鉱の時代をたどる。",
-            "#exhibits .section-lead": "展示の見どころを分かりやすく整理し、初めて訪れる人にも資料館の魅力が伝わるようにまとめています。",
-            "#exhibits .exhibit-card:nth-child(1) h3": "採炭で使用された道具",
-            "#exhibits .exhibit-card:nth-child(1) p": "採炭に使われた器具や関連資料から、炭鉱での仕事の流れを具体的に知ることができます。",
-            "#exhibits .exhibit-card:nth-child(2) h3": "炭鉱での暮らし",
-            "#exhibits .exhibit-card:nth-child(2) p": "仕事を支えた生活用品や日々の記録を通して、炭鉱とともにあった暮らしにふれられます。",
-            "#exhibits .exhibit-card:nth-child(3) h3": "当時の写真と記録",
-            "#exhibits .exhibit-card:nth-child(3) p": "写真や資料に残された風景から、昭和期のまちの空気や人々の営みをたどれます。",
-            "#exhibits .exhibit-card:nth-child(4) h3": "内郷白水町の歩み",
-            "#exhibits .exhibit-card:nth-child(4) p": "炭鉱と地域がともに歩んだ歴史を、観光や学習の入り口として分かりやすく伝えます。",
+            "#exhibits-title": "展示室と庭を歩く",
+            "#exhibits .section-lead": "壁いっぱいの写真を見たら、庭のレールにも目を向けてみてください。石炭を積んだ炭車を、どんな仕組みで坂の上まで運んだのでしょう。",
+            "#exhibits .exhibit-card:nth-child(1) h3": "写真が並ぶ展示室",
+            "#exhibits .exhibit-card:nth-child(1) p": "通路の両側に道具が並び、梁からも資料が下がっています。壁の古写真には、坑内で働く人の姿も見えます。",
+            "#exhibits .exhibit-card:nth-child(2) h3": "巻き上げ機（復元）",
+            "#exhibits .exhibit-card:nth-child(2) p": "大きな歯車の奥にあるのは、ロープを巻き取るドラムです。回転するたびに、重い炭車を少しずつ引き上げます。",
+            "#exhibits .exhibit-card:nth-child(3) h3": "レールの上の炭車",
+            "#exhibits .exhibit-card:nth-child(3) p": "石炭を運んだトロッコです。横から見ると、長い荷台の下に小さな車輪が並んでいるのがわかります。",
+            "#exhibits .exhibit-card:nth-child(4) h3": "丸太で囲んだ入口",
+            "#exhibits .exhibit-card:nth-child(4) p": "丸太を組んだ入口の右手に、白い標柱があります。「炭鉱の生産用具類」がいわき市の有形民俗文化財に指定されたことを伝えています。",
             "#guide .section-kicker": "見学案内",
             "#guide-title": "来館前に確認したい基本情報。",
             "#guide .section-lead": "営業時間、休館日、入館料、駐車場、電話番号をまとめて確認できるように整理しました。",
@@ -1340,11 +1283,11 @@
             ".language-links": { "aria-label": "言語案内" },
             ".access-detail": { "aria-label": "所在地と連絡先" },
             ".map-frame iframe": { "title": "みろく沢炭砿資料館のGoogleマップ" },
-            '.wide-photo img': { "alt": "みろく沢炭砿資料館の展示と館内の様子" },
-            '#exhibits .exhibit-card:nth-child(1) img': { "alt": "炭鉱資料の展示写真" },
-            '#exhibits .exhibit-card:nth-child(2) img': { "alt": "館内に並ぶ歴史資料の写真" },
-            '#exhibits .exhibit-card:nth-child(3) img': { "alt": "昭和の雰囲気を残す展示資料の写真" },
-            '#exhibits .exhibit-card:nth-child(4) img': { "alt": "みろく沢炭砿資料館の外観または周辺の様子" }
+            '.wide-photo img': { "alt": "棚に並ぶ黄色や水色のヘルメットと正面のヘッドランプ" },
+            '#exhibits .exhibit-card:nth-child(1) img': { "alt": "展示室の長い通路と壁に飾られた写真、梁から下がる資料" },
+            '#exhibits .exhibit-card:nth-child(2) img': { "alt": "屋外の波板屋根の下にある巻き上げ機の歯車とドラム" },
+            '#exhibits .exhibit-card:nth-child(3) img': { "alt": "木陰のレールに載った黄色い炭車" },
+            '#exhibits .exhibit-card:nth-child(4) img': { "alt": "青い屋根の下にある丸太組みの入口と、その右の白い標柱" }
           },
           footerCopy: "{year} みろく沢炭砿資料館"
         },
@@ -1356,46 +1299,36 @@
           text: {
             ".skip-link": "Skip to main content",
             ".brand-text": "Mirokuzawa Coal Mine Museum",
-            '.site-nav a[href="#features"]': "Features",
             '.site-nav a[href="#exhibits"]': "Exhibits",
             '.site-nav a[href="#guide"]': "Visitor Info",
-            '.site-nav a[href="#recommend"]': "Recommended",
             '.site-nav a[href="#access"]': "Access",
             '.site-nav a[href="#contact"]': "Contact",
-            ".eyebrow": "Local History Museum",
             "#hero-title": "Mirokuzawa Coal Mine Museum",
-            ".hero-lead": "A small museum in Uchigo-Shiramizu, Iwaki, preserving the history of the Joban coal mines.",
-            ".language-strip > p": "This page is available in Japanese, English, and Chinese.",
-            ".hero-actions .button-primary": "View Visitor Info",
-            '.hero-actions .button[href^="tel:"]': "Call 0246\u201126\u20116282",
-            ".hero-facts li:nth-child(1)": "Location: Uchigo-Shiramizu, Iwaki, Fukushima",
-            ".hero-facts li:nth-child(2)": "Hours: 9:00-16:30",
-            ".hero-facts li:nth-child(3)": "Category: Local history museum",
-            ".hero-facts li:nth-child(4)": "English and Chinese information available",
-            "#features .section-kicker": "Museum Features",
-            "#features-title": "A place that preserves coal mining culture as local memory.",
-            "#features .section-lead": "Rather than relying on flashy effects, the museum presents tools, records, and everyday materials that quietly show the industry and lives of the people who supported it.",
+            "#features .section-kicker": "Our history",
+            "#features-title": "From chicken coop to museum",
+            "#features .section-lead": "Tameo Watanabe mined coal in Mirokuzawa for 20 years. After he left mining, he turned part of the chicken coop outside his home into a gallery for the tools and photos he had collected.",
             "#features .feature-card:nth-child(1) .number": "1",
-            "#features .feature-card:nth-child(1) h3": "Locally Rooted Materials",
-            "#features .feature-card:nth-child(1) p": "Historical materials from the Uchigo-Shiramizu area help visitors understand the story of the Joban coal mines and the local community.",
+            "#features .feature-card:nth-child(1) h3": "After the mine closed",
+            "#features .feature-card:nth-child(1) p": "When the mine closed in March 1963, Watanabe took up poultry farming. In his spare time, he collected old photographs and mining tools.",
             "#features .feature-card:nth-child(2) .number": "2",
-            "#features .feature-card:nth-child(2) h3": "A Showa-Era Atmosphere",
-            "#features .feature-card:nth-child(2) p": "Photographs and tools evoke the lives of the people who worked in and around the coal mines.",
+            "#features .feature-card:nth-child(2) h3": "A room built by hand",
+            "#features .feature-card:nth-child(2) p": "When half the coop fell vacant, Watanabe took down the wire mesh, swept away the dust and lined the walls with plywood his eldest son brought him.",
             "#features .feature-card:nth-child(3) .number": "3",
-            "#features .feature-card:nth-child(3) h3": "A Quiet Place to Explore",
-            "#features .feature-card:nth-child(3) p": "The calm atmosphere makes the museum suitable for sightseeing, study, and local history research.",
-            ".wide-photo figcaption": "Visitors can take a quiet look at materials preserving the memory of the Joban coal mines.",
+            "#features .feature-card:nth-child(3) h3": "Opening day",
+            "#features .feature-card:nth-child(3) p": "The museum opened on 3 November 1989. Inside, miners’ lamps and picks share the gallery with washboards and iron kettles from miners’ homes.",
+            ".wide-photo figcaption span": "Lamps on the front of these helmets lit the way wherever the miners turned their heads.",
+            ".wide-photo figcaption a u": "Read the founder’s account and collection catalogue at the Jōban Coalfield Network (in Japanese)",
             "#exhibits .section-kicker": "Exhibits",
-            "#exhibits-title": "Tracing the coal mining era through photos, tools, and records.",
-            "#exhibits .section-lead": "The exhibits are organized so first-time visitors can easily understand the museum's main points of interest.",
-            "#exhibits .exhibit-card:nth-child(1) h3": "Tools Used in Coal Mining",
-            "#exhibits .exhibit-card:nth-child(1) p": "Tools and related materials help explain how coal mining work was carried out.",
-            "#exhibits .exhibit-card:nth-child(2) h3": "Life Around the Mines",
-            "#exhibits .exhibit-card:nth-child(2) p": "Household items and daily records show the lives that existed alongside the coal mines.",
-            "#exhibits .exhibit-card:nth-child(3) h3": "Photos and Records",
-            "#exhibits .exhibit-card:nth-child(3) p": "Photographs and documents offer a view of the town and daily life in the Showa era.",
-            "#exhibits .exhibit-card:nth-child(4) h3": "The Story of Uchigo-Shiramizu",
-            "#exhibits .exhibit-card:nth-child(4) p": "The museum introduces the history shared by the mines and the local community.",
+            "#exhibits-title": "Inside the museum and out in the yard",
+            "#exhibits .section-lead": "After taking in the photographs on the walls, follow the rails in the yard with your eyes. How did miners get a wagon full of coal up a slope?",
+            "#exhibits .exhibit-card:nth-child(1) h3": "The gallery",
+            "#exhibits .exhibit-card:nth-child(1) p": "Tools line both sides of the aisle, and documents hang from the beams. Look for miners at work underground in the photographs on the wall.",
+            "#exhibits .exhibit-card:nth-child(2) h3": "Mine hoist replica",
+            "#exhibits .exhibit-card:nth-child(2) p": "Behind the large gear is a drum. Each turn winds in more rope, pulling the heavy coal wagon a little farther uphill.",
+            "#exhibits .exhibit-card:nth-child(3) h3": "Coal wagon on rails",
+            "#exhibits .exhibit-card:nth-child(3) p": "This type of wagon carried coal. From the side, notice how small the wheels look beneath the long body.",
+            "#exhibits .exhibit-card:nth-child(4) h3": "The timber entrance",
+            "#exhibits .exhibit-card:nth-child(4) p": "A white marker beside the doorway identifies the mining tools as Tangible Folk Cultural Properties designated by the City of Iwaki.",
             "#guide .section-kicker": "Visitor Information",
             "#guide-title": "Basic information before your visit.",
             "#guide .section-lead": "Check hours, closing days, admission, parking, and phone information before visiting.",
@@ -1457,11 +1390,11 @@
             ".language-links": { "aria-label": "Language selector" },
             ".access-detail": { "aria-label": "Address and contact information" },
             ".map-frame iframe": { "title": "Google Map for Mirokuzawa Coal Mine Museum" },
-            '.wide-photo img': { "alt": "Exhibition area inside Mirokuzawa Coal Mine Museum" },
-            '#exhibits .exhibit-card:nth-child(1) img': { "alt": "Coal mining materials on display" },
-            '#exhibits .exhibit-card:nth-child(2) img': { "alt": "Historical materials displayed inside the museum" },
-            '#exhibits .exhibit-card:nth-child(3) img': { "alt": "Exhibits preserving the atmosphere of the Showa era" },
-            '#exhibits .exhibit-card:nth-child(4) img': { "alt": "Exterior or surrounding area of Mirokuzawa Coal Mine Museum" }
+            '.wide-photo img': { "alt": "Yellow and pale blue mining helmets with lamps mounted on the front" },
+            '#exhibits .exhibit-card:nth-child(1) img': { "alt": "Long gallery aisle with framed photographs on the wall and documents hanging from the beams" },
+            '#exhibits .exhibit-card:nth-child(2) img': { "alt": "Gears and drum of a mine hoist beneath a corrugated roof in the yard" },
+            '#exhibits .exhibit-card:nth-child(3) img': { "alt": "Yellow coal wagon on rails in the shade of the trees" },
+            '#exhibits .exhibit-card:nth-child(4) img': { "alt": "A log-framed entrance beneath a blue roof and a white marker on the right" }
           },
           footerCopy: "{year} Mirokuzawa Coal Mine Museum"
         },
@@ -1473,46 +1406,36 @@
           text: {
             ".skip-link": "跳到正文",
             ".brand-text": "三六沢煤矿资料馆",
-            '.site-nav a[href="#features"]': "特色",
             '.site-nav a[href="#exhibits"]': "展示内容",
             '.site-nav a[href="#guide"]': "参观信息",
-            '.site-nav a[href="#recommend"]': "适合人群",
             '.site-nav a[href="#access"]': "交通",
             '.site-nav a[href="#contact"]': "联系",
-            ".eyebrow": "地方历史博物馆",
             "#hero-title": "三六沢煤矿资料馆",
-            ".hero-lead": "位于福岛县磐城市内乡白水町的小型资料馆，保存并介绍常磐煤矿的历史。",
-            ".language-strip > p": "本页面支持日语、英语和中文显示。",
-            ".hero-actions .button-primary": "查看参观信息",
-            '.hero-actions .button[href^="tel:"]': "拨打 0246\u201126\u20116282",
-            ".hero-facts li:nth-child(1)": "所在地：福岛县磐城市内乡白水町",
-            ".hero-facts li:nth-child(2)": "开放时间：9:00-16:30",
-            ".hero-facts li:nth-child(3)": "类别：地方历史博物馆",
-            ".hero-facts li:nth-child(4)": "提供英语、中文介绍",
-            "#features .section-kicker": "资料馆特色",
-            "#features-title": "把煤矿文化作为地方记忆保存下来的场所。",
-            "#features .section-lead": "这里没有过度华丽的演出，而是通过工具、记录和生活资料，安静地呈现曾经的产业与人们的生活。",
+            "#features .section-kicker": "资料馆的由来",
+            "#features-title": "从鸡舍到资料馆",
+            "#features .section-lead": "渡边为雄在弥勒泽采了20年煤。离开煤矿后，他把家门前的半间鸡舍改成了展厅，摆上自己收集的矿具和老照片。",
             "#features .feature-card:nth-child(1) .number": "一",
-            "#features .feature-card:nth-child(1) h3": "扎根当地的资料",
-            "#features .feature-card:nth-child(1) p": "通过内乡白水町周边保存的常磐煤矿历史资料，可以具体了解当地的发展历程。",
+            "#features .feature-card:nth-child(1) h3": "矿井关闭后",
+            "#features .feature-card:nth-child(1) p": "1963年3月，渡边工作的煤矿关闭了。他开始养鸡，利用闲暇时间收集老照片和采煤工具。",
             "#features .feature-card:nth-child(2) .number": "二",
-            "#features .feature-card:nth-child(2) h3": "昭和时代的氛围",
-            "#features .feature-card:nth-child(2) p": "照片和工具让人想象当年煤矿工作者及其家庭的生活。",
+            "#features .feature-card:nth-child(2) h3": "亲手改造鸡舍",
+            "#features .feature-card:nth-child(2) p": "鸡舍空出一半后，渡边拆下铁丝网，扫去灰尘，再钉上长子带来的胶合板。展厅就这样建成了。",
             "#features .feature-card:nth-child(3) .number": "三",
-            "#features .feature-card:nth-child(3) h3": "适合安静参观的空间",
-            "#features .feature-card:nth-child(3) p": "沉稳的资料馆氛围，适合观光、学习和地方历史研究。",
-            ".wide-photo figcaption": "可以安静地参观保存常磐煤矿记忆的资料。",
+            "#features .feature-card:nth-child(3) h3": "1989年11月3日开馆",
+            "#features .feature-card:nth-child(3) p": "矿灯照亮坑道，镐头用来采煤。馆内还陈列着矿工家中用过的搓衣板和铁壶。",
+            ".wide-photo figcaption span": "架子上摆着矿工的安全帽。头转向哪里，帽子前面的灯就照到哪里。",
+            ".wide-photo figcaption a u": "在常磐煤田网站查看建馆回忆和馆藏目录（日文）",
             "#exhibits .section-kicker": "展示内容",
-            "#exhibits-title": "通过照片、工具和记录追溯煤矿时代。",
-            "#exhibits .section-lead": "展示内容经过整理，第一次到访的游客也能理解资料馆的看点。",
-            "#exhibits .exhibit-card:nth-child(1) h3": "采煤使用的工具",
-            "#exhibits .exhibit-card:nth-child(1) p": "通过采煤工具和相关资料，可以了解煤矿工作的基本流程。",
-            "#exhibits .exhibit-card:nth-child(2) h3": "煤矿旁的生活",
-            "#exhibits .exhibit-card:nth-child(2) p": "生活用品和日常记录展示了与煤矿共存的生活文化。",
-            "#exhibits .exhibit-card:nth-child(3) h3": "当时的照片与记录",
-            "#exhibits .exhibit-card:nth-child(3) p": "照片和资料展现了昭和时期的街道氛围与人们的日常。",
-            "#exhibits .exhibit-card:nth-child(4) h3": "内乡白水町的历史",
-            "#exhibits .exhibit-card:nth-child(4) p": "以容易理解的方式介绍煤矿与当地共同走过的历史。",
+            "#exhibits-title": "走进展厅和庭院",
+            "#exhibits .section-lead": "看过满墙的照片，再看看院里的铁轨。矿工们是怎样把满载煤炭的矿车拉上坡的呢？",
+            "#exhibits .exhibit-card:nth-child(1) h3": "挂满照片的展厅",
+            "#exhibits .exhibit-card:nth-child(1) p": "通道两旁摆满工具，房梁上也挂着资料。墙上的老照片里，还能看到矿工在井下工作的身影。",
+            "#exhibits .exhibit-card:nth-child(2) h3": "矿井提升机（复原品）",
+            "#exhibits .exhibit-card:nth-child(2) p": "大齿轮后面是卷筒。卷筒每转一圈，就收回一段绳索，把沉重的矿车往坡上拉一段。",
+            "#exhibits .exhibit-card:nth-child(3) h3": "铁轨上的矿车",
+            "#exhibits .exhibit-card:nth-child(3) p": "这种矿车用来运煤。从侧面看，长长的车厢下，车轮显得格外小。",
+            "#exhibits .exhibit-card:nth-child(4) h3": "原木围成的入口",
+            "#exhibits .exhibit-card:nth-child(4) p": "入口右侧的白色标柱上写着，馆藏的煤矿生产工具已被磐城市指定为有形民俗文化财。",
             "#guide .section-kicker": "参观信息",
             "#guide-title": "来馆前想确认的基本信息。",
             "#guide .section-lead": "开放时间、休馆日、门票、停车场和电话信息都整理在这里。",
@@ -1574,11 +1497,11 @@
             ".language-links": { "aria-label": "语言选择" },
             ".access-detail": { "aria-label": "地址与联系方式" },
             ".map-frame iframe": { "title": "三六沢煤矿资料馆的Google地图" },
-            '.wide-photo img': { "alt": "三六沢煤矿资料馆的展示与馆内情况" },
-            '#exhibits .exhibit-card:nth-child(1) img': { "alt": "煤矿资料展示照片" },
-            '#exhibits .exhibit-card:nth-child(2) img': { "alt": "馆内陈列的历史资料照片" },
-            '#exhibits .exhibit-card:nth-child(3) img': { "alt": "保留昭和时代氛围的展示资料照片" },
-            '#exhibits .exhibit-card:nth-child(4) img': { "alt": "三六沢煤矿资料馆外观或周边照片" }
+            '.wide-photo img': { "alt": "架子上的黄色和浅蓝色矿工安全帽，前方装有头灯" },
+            '#exhibits .exhibit-card:nth-child(1) img': { "alt": "展厅里的长通道、墙上的照片和梁上悬挂的资料" },
+            '#exhibits .exhibit-card:nth-child(2) img': { "alt": "院里波纹板棚顶下的提升机齿轮和卷筒" },
+            '#exhibits .exhibit-card:nth-child(3) img': { "alt": "树荫下停在铁轨上的黄色矿车" },
+            '#exhibits .exhibit-card:nth-child(4) img': { "alt": "蓝色屋檐下用原木搭成的入口，右侧立着白色标柱" }
           },
           footerCopy: "{year} 三六沢煤矿资料馆"
         }
@@ -1634,11 +1557,8 @@
           footerCopy.textContent = dictionary.footerCopy.replace("{year}", String(currentYear));
         }
 
-        languageButtons.forEach((button) => {
-          const isActive = button.dataset.lang === lang;
-          button.classList.toggle("is-active", isActive);
-          button.setAttribute("aria-pressed", String(isActive));
-        });
+        languagePicker.value = lang;
+        exhibition.localize(lang);
 
         try {
           localStorage.setItem("mirokuzawa-language", lang);
@@ -1647,11 +1567,7 @@
         }
       };
 
-      languageButtons.forEach((button) => {
-        button.addEventListener("click", () => {
-          setLanguage(button.dataset.lang || "ja");
-        });
-      });
+      languagePicker.addEventListener("change", () => setLanguage(languagePicker.value));
 
       if (year) {
         year.textContent = currentYear;
@@ -1664,7 +1580,8 @@
         initialLanguage = "ja";
       }
 
-      setLanguage(initialLanguage);
+      setLanguage(Object.hasOwn(translations, initialLanguage) ? initialLanguage : "ja");
+      exhibition.start();
 
       if (menuButton && nav) {
         const closeMenu = () => {
@@ -1678,7 +1595,7 @@
         });
 
         nav.addEventListener("click", (event) => {
-          if (event.target instanceof HTMLAnchorElement) {
+          if (event.target.closest("a")) {
             closeMenu();
           }
         });
